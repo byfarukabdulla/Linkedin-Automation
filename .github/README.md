@@ -7,11 +7,23 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/byfarukabdulla/Linkedin-automation"><img src="https://img.shields.io/badge/Release-v2.0-a6ff00?style=for-the-badge&logo=github&labelColor=000000" alt="Version"></a>
+  <a href="https://github.com/byfarukabdulla/Linkedin-Automation"><img src="https://img.shields.io/github/stars/byfarukabdulla/Linkedin-Automation?style=for-the-badge&logo=github&label=GitHub%20Stars&color=ffe600&labelColor=000000" alt="GitHub Stars"></a>
+  <a href="https://github.com/byfarukabdulla/Linkedin-Automation"><img src="https://img.shields.io/badge/Release-v--2.0.1-a6ff00?style=for-the-badge&logo=github&labelColor=000000" alt="Version"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-00d2ff?style=for-the-badge&labelColor=000000" alt="License"></a>
-  <a href="https://github.com/byfarukabdulla/Linkedin-automation/actions"><img src="https://img.shields.io/badge/GitHub%20Actions-Automated-ffe600?style=for-the-badge&logo=githubactions&logoColor=black&labelColor=000000" alt="Actions"></a>
+  <a href="https://github.com/byfarukabdulla/Linkedin-Automation/actions"><img src="https://img.shields.io/badge/GitHub%20Actions-Automated-ffe600?style=for-the-badge&logo=githubactions&logoColor=black&labelColor=000000" alt="Actions"></a>
   <a href="https://www.anthropic.com"><img src="https://img.shields.io/badge/AI%20Model-Claude-c084fc?style=for-the-badge&logo=anthropic&labelColor=000000" alt="Claude"></a>
 </p>
+
+---
+
+## Free Buffer Alternative — Simple Backend & One API
+
+Looking for a **100% free Buffer alternative** that makes publishing effortless?
+
+- **Everything Free Publishing**: Zero monthly fees or paid seats — self-hosted and free on GitHub Actions.
+- **Easy Like Buffer**: Set your topic and schedule once, and let the pipeline discover, write, and publish automatically.
+- **Simple Backend, One Unified API**: One lightweight backend manages schedules, 24-hour deduplication, and credentials so you can automate every platform at once from a single workflow.
+- **1,000+ Star Goal**: Help us reach **1,000 GitHub stars** by starring the repo!
 
 ---
 
