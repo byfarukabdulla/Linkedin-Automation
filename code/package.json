@@ -4,7 +4,7 @@
   "private": true,
   "scripts": {
     "start": "npx tsx src/scripts/cron.ts",
-    "auth": "npx tsx src/scripts/get-linkedin-token.ts"
+    "typecheck": "npx tsc --noEmit"
   },
   "devDependencies": {
     "@types/node": "^20.0.0",

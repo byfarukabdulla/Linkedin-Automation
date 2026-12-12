@@ -3,10 +3,10 @@ import path from "path";
 import { fetchWithRetry } from "./utils";
 import { Article } from "./tavily";
 
-const CLAUDE_MODELS = [
-  process.env.ANTHROPIC_MODEL || "claude-fable-5-1",
-  "claude-fable-5",
-];
+function getClaudeModels(): string[] {
+  const primary = process.env.ANTHROPIC_MODEL?.trim() || "claude-fable-5-1";
+  return Array.from(new Set([primary, "claude-fable-5"]));
+}
 
 async function callClaude(
   systemPrompt: string,
@@ -22,11 +22,12 @@ async function callClaude(
     );
   }
 
-  if (modelIndex >= CLAUDE_MODELS.length) {
+  const models = getClaudeModels();
+  if (modelIndex >= models.length) {
     throw new Error("All configured Claude models failed. Please verify your API key and model access.");
   }
 
-  const currentModel = CLAUDE_MODELS[modelIndex];
+  const currentModel = models[modelIndex];
   console.log(`[Claude] Using model: ${currentModel}`);
 
   const body: any = {
@@ -58,7 +59,11 @@ async function callClaude(
 
     if (!response.ok) {
       const errText = await response.text();
-      throw new Error(`Claude API error (${response.status}): ${response.statusText} - ${errText}`);
+      const err = new Error(`Claude API error (${response.status}): ${response.statusText} - ${errText}`);
+      if (response.status === 401 || response.status === 403) {
+        (err as Error & { nonRetryable?: boolean }).nonRetryable = true;
+      }
+      throw err;
     }
 
     const data = await response.json();
@@ -84,10 +89,13 @@ async function callClaude(
 
     return content;
   } catch (error) {
+    if ((error as Error & { nonRetryable?: boolean }).nonRetryable) {
+      throw error;
+    }
     console.warn(
       `[Claude] Error with model ${currentModel}: ${(error as Error).message}. Falling back to next model...`
     );
-    if (modelIndex + 1 < CLAUDE_MODELS.length) {
+    if (modelIndex + 1 < models.length) {
       return callClaude(systemPrompt, userPrompt, expectJson, signal, modelIndex + 1);
     }
     throw error;

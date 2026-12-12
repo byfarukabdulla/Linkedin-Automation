@@ -26,8 +26,8 @@
   --font-body: 'Inter', sans-serif;
   --font-code: 'Fira Code', monospace;
 
-  --radius-brutal: 12px;
-  --radius-pill: 999px;
+  --radius-brutal: 0;
+  --radius-pill: 0;
   --transition: all 0.15s cubic-bezier(0.2, 0, 0, 1);
 }
 
@@ -125,7 +125,7 @@ p { font-weight: 500; color: var(--color-muted); }
   color: var(--color-black);
   cursor: pointer;
   padding: 0.5rem 1rem;
-  border-radius: var(--radius-brutal);
+  border-radius: 0;
   border: 2px solid transparent;
   transition: var(--transition);
   text-transform: uppercase;
@@ -151,7 +151,7 @@ p { font-weight: 500; color: var(--color-muted); }
   justify-content: center;
   gap: 0.5rem;
   padding: 0.75rem 1.6rem;
-  border-radius: var(--radius-brutal);
+  border-radius: 0;
   border: var(--border-thick);
   box-shadow: var(--shadow-md);
   font-family: var(--font-heading);
@@ -212,7 +212,7 @@ p { font-weight: 500; color: var(--color-muted); }
   background: var(--color-white);
   border: var(--border-thick);
   box-shadow: var(--shadow-sm);
-  border-radius: 8px;
+  border-radius: 0;
   font-size: 1.4rem;
   padding: 0.35rem 0.65rem;
   cursor: pointer;
@@ -232,7 +232,7 @@ p { font-weight: 500; color: var(--color-muted); }
   border: var(--border-thick);
   box-shadow: var(--shadow-sm);
   padding: 0.4rem 1.1rem;
-  border-radius: var(--radius-pill);
+  border-radius: 0;
   font-family: var(--font-heading);
   font-weight: 900;
   font-size: 0.9rem;
@@ -275,7 +275,7 @@ p { font-weight: 500; color: var(--color-muted); }
   background: var(--color-white);
   border: var(--border-ultra);
   box-shadow: var(--shadow-lg);
-  border-radius: var(--radius-brutal);
+  border-radius: 0;
   padding: 2rem 1.5rem;
   max-width: 1000px;
   margin: 0 auto;
@@ -290,7 +290,7 @@ p { font-weight: 500; color: var(--color-muted); }
   padding: 0.3rem 0.9rem;
   border: 2px solid #000;
   box-shadow: 2px 2px 0px #000;
-  border-radius: 6px;
+  border-radius: 0;
 }
 
 .pipeline-grid {
@@ -303,7 +303,7 @@ p { font-weight: 500; color: var(--color-muted); }
   background: var(--bg-card-alt);
   border: var(--border-thick);
   box-shadow: var(--shadow-sm);
-  border-radius: var(--radius-brutal);
+  border-radius: 0;
   padding: 1.25rem 1rem;
   transition: var(--transition);
 }
@@ -347,7 +347,7 @@ section {
   border: 2px solid #000;
   box-shadow: 3px 3px 0px #000;
   padding: 0.25rem 0.8rem;
-  border-radius: var(--radius-pill);
+  border-radius: 0;
   font-family: var(--font-heading);
   font-weight: 900;
   font-size: 0.85rem;
@@ -365,7 +365,7 @@ section {
   background: var(--color-white);
   border: var(--border-ultra);
   box-shadow: var(--shadow-md);
-  border-radius: var(--radius-brutal);
+  border-radius: 0;
   padding: 2rem;
   transition: var(--transition);
   display: flex;
@@ -388,7 +388,7 @@ section {
   font-size: 1.8rem;
   width: 54px;
   height: 54px;
-  border-radius: var(--radius-brutal);
+  border-radius: 0;
   border: var(--border-thick);
   box-shadow: var(--shadow-sm);
   display: flex;
@@ -416,7 +416,7 @@ section {
   background: var(--color-white);
   border: var(--border-ultra);
   box-shadow: var(--shadow-md);
-  border-radius: var(--radius-brutal);
+  border-radius: 0;
   padding: 2rem;
   transition: var(--transition);
 }
@@ -432,7 +432,7 @@ section {
   background: var(--color-yellow);
   border: var(--border-thick);
   box-shadow: var(--shadow-sm);
-  border-radius: 50%;
+  border-radius: 0;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -450,7 +450,7 @@ section {
 .code-box {
   background: #f8fafc;
   border: var(--border-thick);
-  border-radius: 10px;
+  border-radius: 0;
   box-shadow: 4px 4px 0px #000000;
   margin: 1.25rem 0 0;
   overflow: hidden;
@@ -475,7 +475,7 @@ section {
   color: #000;
   border: 2px solid #000;
   box-shadow: 2px 2px 0px #000;
-  border-radius: 6px;
+  border-radius: 0;
   padding: 0.25rem 0.75rem;
   font-family: var(--font-heading);
   font-weight: 900;
@@ -523,7 +523,7 @@ section {
   color: #0369a1;
   border: 2px solid #000;
   padding: 0.25rem 0.6rem;
-  border-radius: 6px;
+  border-radius: 0;
   font-family: var(--font-code);
   font-size: 0.82rem;
   font-weight: 800;
@@ -537,7 +537,7 @@ section {
 .brutal-table-wrap {
   border: var(--border-ultra);
   box-shadow: var(--shadow-md);
-  border-radius: var(--radius-brutal);
+  border-radius: 0;
   overflow-x: auto;
   background: var(--color-white);
   margin-top: 1.5rem;
@@ -573,7 +573,7 @@ section {
   border: 2px solid #000;
   box-shadow: 2px 2px 0px #000;
   padding: 0.25rem 0.65rem;
-  border-radius: 6px;
+  border-radius: 0;
   font-size: 0.88rem;
   display: inline-block;
   word-break: break-word;
@@ -583,7 +583,7 @@ section {
   background: var(--color-kofi);
   border: var(--border-ultra);
   box-shadow: var(--shadow-lg);
-  border-radius: var(--radius-brutal);
+  border-radius: 0;
   padding: 3.5rem 2rem;
   text-align: center;
   color: var(--color-white);
@@ -616,7 +616,7 @@ section {
   background: var(--color-white);
   border: var(--border-ultra);
   box-shadow: var(--shadow-lg);
-  border-radius: var(--radius-brutal);
+  border-radius: 0;
   padding: 2.5rem;
 }
 
@@ -638,7 +638,7 @@ section {
   padding: 0.9rem 1.1rem;
   background: var(--bg-card-alt);
   border: var(--border-thick);
-  border-radius: 8px;
+  border-radius: 0;
   font-family: var(--font-body);
   font-weight: 600;
   font-size: 1rem;
@@ -663,7 +663,7 @@ textarea.brutal-input {
   background: var(--color-white);
   border: var(--border-ultra);
   box-shadow: var(--shadow-lg);
-  border-radius: var(--radius-brutal);
+  border-radius: 0;
   padding: 3.5rem 3rem;
   max-width: 900px;
   margin: 0 auto;
@@ -704,7 +704,7 @@ textarea.brutal-input {
 
 .footer-grid {
   display: grid;
-  grid-template-columns: 2fr 1fr 1fr 1.5fr;
+  grid-template-columns: 2fr 1fr 1fr;
   gap: 2.5rem;
   margin-bottom: 2.5rem;
 }
@@ -725,7 +725,7 @@ textarea.brutal-input {
   padding: 0.2rem 0.65rem;
   border: 2px solid #000;
   box-shadow: 2px 2px 0px #000;
-  border-radius: 4px;
+  border-radius: 0;
 }
 
 .footer-col ul {
@@ -771,7 +771,7 @@ textarea.brutal-input {
   background: var(--color-yellow);
   border: var(--border-ultra);
   box-shadow: var(--shadow-lg);
-  border-radius: var(--radius-brutal);
+  border-radius: 0;
   padding: 1rem 1.75rem;
   font-family: var(--font-heading);
   font-weight: 900;

@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://witrfaruk.github.io/Linkedin-Automation/sitemap.xml
+Sitemap: https://byfarukabdulla.github.io/Linkedin-Automation/sitemap.xml
